@@ -1,0 +1,45 @@
+# Build artifacts
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio temporary files
+.vs/
+
+# Rider files
+.idea/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Publish output / self-contained single-file publish directories
+publish/
+*.exe
+*.dll
+*.deps.json
+*.runtimeconfig.json
+
+# NuGet packages
+*.nupkg
+packages/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Ignore generated coverage and test output
+coverage/
+*.coverage
+*.coveragexml
+
+# Keep source, config, docs and demo assets only
